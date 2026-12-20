@@ -1,0 +1,325 @@
+
+/* EVENT DETAILS PAGE */
+
+.event-details-page {
+    min-height: 70vh;
+    padding: 55px 7% 80px;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.event-details-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* BACK LINK */
+
+.back-to-events {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: var(--accent-light);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back-to-events:hover {
+    color: var(--accent-primary);
+}
+
+/* EMPTY STATE */
+
+.event-details-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 75px 25px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+}
+
+.event-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin-bottom: 22px;
+    border-radius: 18px;
+    background: var(--bg-secondary);
+    font-size: 32px;
+}
+
+.event-details-empty h1 {
+    margin: 0 0 13px;
+    font-size: 30px;
+}
+
+.event-details-empty p {
+    max-width: 480px;
+    margin: 0 0 18px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.event-details-empty small {
+    margin-bottom: 25px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+/* BROWSE EVENTS BUTTON */
+
+.back-events-button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--accent-primary);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.back-events-button:hover {
+    background: var(--accent-hover);
+}
+
+/* EVENT DETAILS CARD */
+
+.event-details-card {
+    padding: 30px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+}
+
+.event-details-card > div:first-child {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.event-details-card > div:first-child span {
+    padding: 7px 12px;
+    border-radius: 7px;
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.event-details-card h1 {
+    margin: 0 0 15px;
+    color: var(--text-primary);
+    font-size: 32px;
+}
+
+.event-details-card > p {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.event-details-card h3 {
+    margin: 0 0 18px;
+    color: var(--text-primary);
+    font-size: 20px;
+}
+
+.event-details-card > div:nth-of-type(2) {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--bg-secondary);
+}
+
+.event-details-card > div:nth-of-type(2) p {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.event-details-card > div:nth-of-type(2) p:last-child {
+    border-bottom: none;
+}
+
+.event-details-card > div:nth-of-type(2) strong {
+    color: var(--text-primary);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .event-details-page {
+        padding: 40px 5% 60px;
+    }
+
+    .event-details-empty {
+        padding: 55px 18px;
+    }
+
+    .event-details-empty h1 {
+        font-size: 25px;
+    }
+
+    .event-details-empty p {
+        font-size: 14px;
+    }
+
+    .event-details-card {
+        padding: 20px;
+    }
+
+    .event-details-card h1 {
+        font-size: 25px;
+    }
+
+    .event-details-card > div:nth-of-type(2) p {
+        flex-direction: column;
+    }
+}
+
+/* COMPETITION REGISTRATION ACTIONS */
+
+.competition-actions {
+    margin-top: 25px;
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--bg-card);
+    color: var(--text-primary);
+}
+
+.competition-actions h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+}
+
+.competition-actions p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.competition-action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.competition-action-button {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: var(--accent-primary);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.competition-action-button:hover {
+    background: var(--accent-hover);
+}
+
+.competition-action-button.secondary {
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.competition-action-button.secondary:hover {
+    background: var(--bg-primary);
+}
+
+.competition-registration-notice {
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .competition-actions {
+        padding: 20px;
+    }
+
+    .competition-action-buttons {
+        flex-direction: column;
+    }
+
+    .competition-action-button {
+        text-align: center;
+    }
+}
+/* FESTIVAL SCHEDULE INFORMATION */
+
+.event-schedule-information {
+    margin-top: 28px;
+    margin-bottom: 25px;
+    padding: 22px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.event-schedule-information h3 {
+    margin: 0 0 18px;
+    color: var(--text-primary);
+    font-size: 20px;
+}
+
+.event-schedule-information p {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.event-schedule-information p:last-child {
+    border-bottom: none;
+}
+
+.event-schedule-information strong {
+    color: var(--text-primary);
+}
+
+.event-schedule-information .event-unscheduled-notice {
+    display: block;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    border-bottom: none;
+}
+
+/* RESPONSIVE SCHEDULE */
+
+@media (max-width: 600px) {
+    .event-schedule-information {
+        padding: 17px;
+    }
+
+    .event-schedule-information p {
+        flex-direction: column;
+    }
+}
