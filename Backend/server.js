@@ -17,7 +17,7 @@ import publicFestivalRoutes from "./routes/publicFestivalRoutes.js";
 import judgeRoutes from "./routes/judgeRoutes.js";
 
 const DEFAULT_ORIGINS = [
-    "https://websitesecond.vercel.app",
+    "https://react-express-web-final-project.vercel.app",
     "http://localhost:5173",
     "http://127.0.0.1:5173"
 ];
@@ -94,7 +94,7 @@ export const createApp = () => {
             if (
                 !origin ||
                 origins.includes(origin) ||
-                /^https:\/\/websitesecond-[a-z0-9]+-nuk-3batman\.vercel\.app$/.test(origin)
+                /^https:\/\/react-express-web-final-project-[a-z0-9]+-nuk-3batman\.vercel\.app$/.test(origin)
             ) {
                 callback(null, true);
             } else {

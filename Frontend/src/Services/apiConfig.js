@@ -3,7 +3,7 @@
 // the fallback so existing deployments keep working unchanged.
 export const API_BASE_URL = (
     import.meta.env.VITE_API_BASE_URL ||
-    "https://react-express-website2.onrender.com/api"
+    "https://react-express-web-final-project.onrender.com/api"
 ).replace(/\/+$/, "");
 
 export default API_BASE_URL;
